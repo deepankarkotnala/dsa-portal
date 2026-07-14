@@ -1,0 +1,9 @@
+{
+  "name": "dsa-portal",
+  "version": "1.0.0",
+  "description": "Clean, light-themed portal to learn and practice 507 curated DSA problems in Python — in the browser.",
+  "type": "module",
+  "scripts": {
+    "start": "python -m http.server 8000"
+  }
+}
